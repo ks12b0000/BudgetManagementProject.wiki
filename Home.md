@@ -1,1 +1,2 @@
-Welcome to the wanted-pre-onboarding-budget-management wiki!
+## 소개
+원티드 프리온보딩 인턴십 과제 중 예산 관리 프로젝트를 진행 중 입니다.
